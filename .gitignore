@@ -1,0 +1,25 @@
+# Dependencies
+.venv/
+__pycache__/
+*.pyc
+
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+settings.json
+!settings.example.json
+
+# Logs & Data
+user_logs/
+feedback_memory/
+*.log
+
+# Project Files
+.modo-bot.lock
+.agent/
+_bmad/
+_bmad-output/
+
+# Testing
+.pytest_cache/
